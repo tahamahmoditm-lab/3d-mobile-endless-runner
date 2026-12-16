@@ -1,0 +1,4 @@
+{ "name":"Rail Rush 3D","short_name":"Rail Rush","start_url":".","display":"standalone","orientation":"any",
+  "background_color":"#14213d","theme_color":"#14213d",
+  "description":"A 3D endless runner through five railway worlds.",
+  "icons":[{ "src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any" }] }
